@@ -1,0 +1,47 @@
+/* REPLICA: the original Flexora demo layout and sample copy. Demo values (phone, address, ratings) are placeholders. */
+window.SITE={
+brand:"Flexora",title:"Flexora | Chiropractors and Physical Therapists",phone:"(422) 820 820",phoneHref:"+422820820",whatsapp:"422820820",
+headerCta:{label:"Appointment",href:"#contact"},
+nav:[{label:"Home",href:"#top"},{label:"About",href:"#about",sub:[{label:"Who we are",href:"#about"},{label:"Testimonials",href:"#reviews"}]},
+{label:"Services",href:"#services",sub:[{label:"Chiropractic Care",href:"#services"},{label:"Chronic Pain",href:"#services"},{label:"Sport Injuries",href:"#services"},{label:"Posture Correction",href:"#services"}]},
+{label:"Patients",href:"#patients",sub:[{label:"Book an appointment",href:"#contact"},{label:"FAQ",href:"#faq"}]},{label:"Conditions",href:"#conditions"},{label:"Contact us",href:"#contact"}],
+hero:{img:"images/hero.jpg",title:"Pain-Free Living Starts with Chiropractic Care",btn1:{label:"New Patient Special",href:"#patients"},btn2:{label:"Book Appointment",href:"#contact"},
+ rating:{value:"4.9",label:"Demo rating"},perks:["Same-day appointments available","New patient special offer","Insurance accepted"]},
+intro:{img:"images/doctor.jpg",name:"Dr. Kevin Morra",role:"Chiropractor / Founder",eyebrow:"Meet Dr. Kevin Morra",title:"Empowering Health Through Expert Care",
+ text:"While chiropractic care is well-known for treating back pain, its benefits go far beyond that. Many of our patients come to us for back pain and leave with improved posture, fewer headaches, and a greater overall sense of well-being.",
+ btn1:{label:"Learn More",href:"#why"},btn2:{label:"Office Hours",href:"#contact"},wide:"images/clinic.jpg"},
+services:{eyebrow:"Services",title:"Begin Your Journey to Better Health",cta:{label:"View All Services",href:"#services"},items:[
+ {img:"images/svc1.jpg",title:"Chiropractic Care",text:"Restores alignment, improves mobility, supports lasting health."},
+ {img:"images/svc2.jpg",title:"Chronic Pain",text:"Reduces discomfort, restores movement, improves daily life."},
+ {img:"images/svc3.jpg",title:"Sport Injuries",text:"Speeds recovery, prevents setbacks, enhances performance."},
+ {img:"images/svc4.jpg",title:"Posture Correction",text:"Relieves strain, improves alignment, supports balance."}]},
+why:{eyebrow:"Why choose us",title:"Our Commitment to Exceptional Care",text:"We combine clinical expertise with a patient-first approach to deliver consistent, lasting results. You're not just a number here, you're part of our care family.",
+ note:"We accept all PPO insurance and offer free verification for your peace of mind.",award:{title:"Best Chiropractors",text:"Customer Choice"},
+ points:["Hands-On, Not Rushed","Personalized Care","Same-Day Appointments","Licensed Chiropractor","Flexible Scheduling","Long-Term Wellness"]},
+conditions:{eyebrow:"Conditions treated",title:"Common Areas and Symptoms We Help",text:"We take a comprehensive approach to relieving chronic pain, offering a range of treatment options delivered by our team. Our areas of focus include:",
+ cta:{label:"See More Conditions",href:"#conditions"},items:[{label:"Sciatica"},{label:"Headaches and Migraines"},{label:"Injuries"},{label:"Back Pain"},{label:"Neck Pain"},{label:"Leg Pain"},{label:"Feet"}]},
+tiles:[{small:"Paperwork",title:"Patient Paperwork and Required Documents",href:"#contact"},
+ {kind:"dark",big:"4.8",small:"Customer Rating, based on Google reviews (demo)",title:"We Value Our Patients' Experience",href:"#reviews"},
+ {kind:"gold",small:"Special offer",title:"Take Advantage Of Our New Patient Special",href:"#contact"}],
+struggle:{title:"Are You Struggling with:",chips:[{label:"Headaches and Migraines"},{label:"Sciatica"},{label:"Neck Pain"},{label:"Hip Pain"}],btn:{label:"Book Appointment",href:"#contact"}},
+testimonials:{sample:true,eyebrow:"Testimonials",title:"Real People, Real Results",score:"4.9",scoreLabel:"Demo rating",cta:{label:"View More",href:"#reviews"},items:[
+ {text:"After a sports injury, I was worried I'd never regain full mobility. The care I received here helped me recover faster and strengthened areas I hadn't realised were weak.",name:"Rebecca Lorenna",tag:"Massage Therapy"},
+ {text:"The team is incredibly welcoming and knowledgeable. They took the time to listen and created a plan that truly works for me.",name:"Luis Dias",tag:"Chronic Pain"},
+ {text:"I've struggled with back pain for years, and after just a few sessions I feel like a new person. The space is calming and the therapists are skilled.",name:"Maya Sanches",tag:"Disc Injury"},
+ {text:"This place is peaceful and clean. I felt relaxed the moment I arrived.",name:"Elena Donovan",tag:"Sciatica"}]},
+blog:{eyebrow:"Blog",title:"Helpful Tips and Articles",cta:{label:"Read All",href:"#"},items:[
+ {img:"images/blog1.jpg",cat:"Care",title:"A Muscle Imbalance Could Put You at Risk of Injury"},{cat:"Pregnancy",title:"Is Chiropractic Care Safe During Pregnancy"},{cat:"Migraines",title:"Chiropractors May Relieve Migraines"}]},
+appointment:{title:"Request An Appointment",text:"Fill out the form below, and we'll contact you shortly.",submit:"Submit",options:["Chiropractic Care","Chronic Pain","Sport Injuries","Posture Correction"]},
+contact:{address:"200 Sutter St Suite 602, San Francisco, CA 94108",hours:["Mon-Thu: 7:30am - 7:30pm","Friday: 8:00am - 4:30pm"],img:""},
+faq:{eyebrow:"FAQ",title:"Frequently Asked Questions",items:[
+ {q:"Do you accept insurance?",a:"We want care to be accessible for everyone. We work with many insurance providers and will gladly help you check your coverage. If you're unsure, just give us a call."},
+ {q:"How do I know which treatment option is right for me?",a:"After your assessment we explain the options and recommend the approach that suits you, so you can decide with confidence."},
+ {q:"Can I get a same-day appointment?",a:"We make every effort to offer same-day appointments whenever possible. Availability depends on your needs and our schedule."},
+ {q:"What should I expect during my first visit?",a:"We start with a conversation about your health, followed by an exam. Then we explain your options and create a personalised care plan."}]},
+map:"https://maps.google.com/maps?q=200%20Sutter%20St%20San%20Francisco&t=m&z=15&output=embed",
+footer:{about:"Hands-on care for lasting relief, mobility and wellbeing.",copy:"© 2026 Flexora demo. All rights reserved.",legal:[{label:"Terms of Service",href:"#"},{label:"Privacy Policy",href:"#"}],
+ columns:[{title:"About",links:[{label:"Who we are",href:"#about"},{label:"Reviews",href:"#reviews"},{label:"Contact us",href:"#contact"}]},
+ {title:"Services",links:[{label:"Chiropractic Care",href:"#services"},{label:"Chronic Pain",href:"#services"},{label:"Sport Injuries",href:"#services"},{label:"Posture Correction",href:"#services"}]},
+ {title:"Conditions",links:[{label:"Back pain",href:"#conditions"},{label:"Neck pain",href:"#conditions"},{label:"Sciatica",href:"#conditions"}]},
+ {title:"Patients",links:[{label:"Book an appointment",href:"#contact"},{label:"FAQ",href:"#faq"}]}]}
+};
